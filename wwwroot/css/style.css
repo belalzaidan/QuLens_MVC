@@ -1,0 +1,337 @@
+:root {
+  --primary-color: #e51643;
+  --secondary-color: #9e102e;
+  --background-color: #fff;
+  --text-color: #000;
+  --link-color: #007bff;
+  --font-family: "Trebuchet MS", sans-serif;
+}
+
+
+body{
+  max-width: 800px; margin: 9em auto 6em auto;
+}
+main{
+  margin: 0 15px;
+}
+
+
+/* --- Responsive styling for cards ---*/
+.card, .card.img{
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+@media (max-width: 991px){
+  .card, .card.img{
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  }
+  
+}
+
+
+/* --- Buttons  --- */
+.btn {
+    background-color: var(--primary-color);
+    border-color: #fff;
+    border-radius: 8px;
+  }
+
+  .btn:hover {
+    background-color: var(--secondary-color);
+    border-color: #fff;
+    border-radius: 8px;
+  }
+
+/* --- NavBar Stylings --- */
+.navbar {
+  background-color: rgba(255, 255, 255, 0.95); /* Slightly less transparent for small screens */
+  
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  margin: 20px;
+}
+
+/* Styling for larger screens with backdrop-filter */
+@media (min-width: 991px) {
+  .navbar {
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(5px);
+  }
+}
+
+/* Custom offcanvas adjustments */
+.offcanvas-body {
+  overflow-y: auto;
+  max-height: 100vh;
+  padding-bottom: 1rem; /* Avoids items getting cut off */
+}
+
+.offcanvas-header {
+  background-color: rgba(255, 255, 255, 0.9); /* Matching navbar style */
+} 
+
+  .navbar-toggler {
+    border: none;
+  }
+
+  .navbar-toggler:focus,
+  .btn-close:focus {
+    box-shadow: none;
+  }
+
+  .nav-link {
+    color: #000;
+    font-weight: 1000;
+    position: relative;
+    font-size: 20px;
+    padding: 0.5em 1em;
+  }
+
+  .nav-link:hover,
+  .nav-link.active::before {
+    color: #000;
+  }
+
+/* Searchbar stuff */
+#searchContainer {
+  transition: width 0.4s ease-in-out;
+  width: 0;
+  overflow: hidden;
+}
+
+#searchContainer.show {
+  width: 200px; /* Adjust to desired expanded width */
+}
+
+@media (min-width: 992px) {
+  #searchForm {
+    margin-left: 20px;
+  }
+
+  .navbar-title {
+    display: none;
+  }
+}
+
+.navbar-nav {
+  transition: transform 0.4s ease-in-out;
+}
+
+.navbar-nav.shift-left {
+  transform: translateX(-100px); /* Adjust for desired distance */
+}
+
+  @media (min-width: 990px) {
+    .nav-link::before {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 2px;
+      background-color: #000;
+      visibility: hidden;
+      transition: 0.2s ease-in-out;
+    }
+
+    .nav-link:hover::before {
+      width: 80%;
+      visibility: visible;
+    }
+  }
+
+  .navbar-title {
+    margin-left: 10px;
+  }
+
+  #basic-addon1 {
+    background-color: var(--primary-color);
+    color: #e6e6e6;
+  }
+
+  .custom-collapse {
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0s ease, opacity 0s ease;
+  }
+
+  .custom-collapse.show {
+
+    max-height: 100px;
+    /* Set max-height to allow full expansion */
+    opacity: 1;
+  }
+
+
+  .action-link {
+    color: #000;
+    margin-right: 20px;
+    font-size: 20px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.action-link:hover {
+    color: var(--primary-color);
+}
+
+.post-actions-left {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.post-container {
+    margin: 20px auto;
+    max-width: 600px;
+    padding: 0%;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+}
+
+.profile-picture {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.post-details {
+    padding: 0 20px 20px 20px;
+}
+
+.username {
+    font-weight: bold;
+}
+
+.post-image img {
+    width: 100%;
+    height: auto;
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+}
+
+.post-caption
+/*, .post-comments */ {
+    padding: 10px 0;
+}
+
+.comment {
+    margin-top: 5px;
+}
+
+.comment-username {
+    font-weight: bold;
+}
+
+
+/*Search Page*/
+.card-img-left {
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+/* --- Styles for modals, e.g, CreatePost, Comment, and LogoutConfirm modals ---*/
+.create-post-container {
+  margin: 20px auto;
+  max-width: 600px;
+  padding: 0;
+}
+
+.create-post-header {
+  display: flex;
+  align-items: center;
+}
+
+.profile-picture {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.username {
+  font-weight: bold;
+  flex-grow: 1;
+}
+
+.upload-icon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+.modal-dialog {
+  max-width: 800px;
+  margin: 1.75rem auto;
+}
+
+.comment-profile-picture {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.comment-content {
+  flex-grow: 1;
+  margin-left: 10px;
+}
+
+.comment-bubble {
+  background-color: #f1f1f1;
+  border-radius: 15px;
+  padding: 10px;
+  position: relative;
+}
+
+.comment-bubble::after {
+  content: '';
+  position: absolute;
+  top: 10px;
+  left: -10px;
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent #f1f1f1 transparent transparent;
+}
+
+.modal-body {
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+
+
+/* --- Styles for Input and Form groups --- */
+.input-group-text {
+  background-color: var(--link-color);
+  color: white;
+  border-radius: 50%;
+  border: none;
+}
+
+.form-control {
+  border-radius: 20px;
+  transition: height 0.2s;
+
+}
+  .form-control::-webkit-scrollbar {
+  display: none;
+}
+
+.form-control {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.form-control:focus {
+  height: auto;
+}

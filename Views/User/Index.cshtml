@@ -1,0 +1,40 @@
+@model IEnumerable<Qulens.Models.User>
+
+
+    <div class="container mt-5">
+        <h2>All Users</h2>
+
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>User name</th>
+                    <th>Email</th>
+                    @* <th>Created At</th> 
+                    <th>Actions</th> *@
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var user in Model)
+                {
+                    <tr>
+                        <td>@user.UserId</td>
+                        <td>@user.UserName</td>
+                        <td>@user.Email</td>
+                        <td>@user.UserCreatedAt</td>
+                        
+                        @* <td>@user.CreatedAt.ToString("f")</td> *@
+                        <td>
+                            <a href="/User/Edit/@user.UserId" class="btn btn-sm btn-warning">Edit</a>
+                        </td>
+                        <td>
+                            <a href="/User/Delete/@user.UserId" class ="btn btn-sm btn-danger">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <a href="/User/Create" class="btn btn-primary">Create New User</a>
+    </div>
+

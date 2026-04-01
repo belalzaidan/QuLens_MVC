@@ -1,0 +1,21 @@
+@model IEnumerable<Comment>
+<h1>Comments</h1>
+@if (Model != null && Model.Any())
+{
+    foreach (var comment in Model)
+    {
+        <div class="comment">
+            
+            <div class="comment-body">
+            <p>@comment.Content</p>
+            </div>
+        </div>
+    }
+}
+else
+{
+    <p>No comments available.</p>
+}
+<partial name="_Comment" model="new Comment()" />
+
+

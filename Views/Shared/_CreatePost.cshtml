@@ -1,0 +1,63 @@
+@model Post
+
+<!-- Trigger Button for Modal -->
+<div class="card create-post-container">
+    <div class="card-header create-post-header">
+        <img src="/Images/defaultUserImage.png" alt="User Profile Picture" class="profile-picture">
+        <span class="username">Add your note</span>
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828911.png" alt="Upload Icon" class="upload-icon" data-toggle="modal" data-target="#newCreatePostModal">
+    </div>
+</div>
+
+<!-- New Modal Structure -->
+<div class="modal fade" id="newCreatePostModal" tabindex="-1" role="dialog" aria-labelledby="newCreatePostModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="newCreatePostModalLabel">Create Post</h5>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form asp-action="Create" method="post" enctype="multipart/form-data">
+                    <!-- Post Content -->
+                    <div class="form-group">
+                        <textarea asp-for="Content" class="form-control" placeholder="What's on your mind?" rows="3"></textarea>
+                        <span asp-validation-for="Content" class="text-danger"></span>
+                    </div>
+
+                    <!-- Image Upload Section -->
+                    <div class="form-group mt-3">
+                        <label for="imageFile">Upload an Image</label>
+                        <input type="file" name="imageFile" id="imageFile" class="form-control" accept="image/*" />
+                        <span asp-validation-for="ImageUrl" class="text-danger"></span>
+                    </div>
+
+                    <!-- Success or Error Messages -->
+                    @if (!string.IsNullOrEmpty(ViewBag.ErrorMessage))
+                    {
+                        <div class="alert alert-danger" role="alert">
+                            <strong>Error:</strong> @ViewBag.ErrorMessage
+                        </div>
+                    }
+
+                    @if (!ViewData.ModelState.IsValid && ViewData.ModelState["File"]?.Errors.Count > 0)
+                    {
+                        <div class="alert alert-danger mt-3">
+                            Please select an image file.
+                        </div>
+                    }
+
+                    <!-- Submit Button -->
+                    <div class="form-group mt-3 text-right">
+                        <button type="submit" class="btn btn-primary">
+                            Post
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+

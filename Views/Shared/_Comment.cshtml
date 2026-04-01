@@ -1,0 +1,13 @@
+@model Comment
+
+<div class="comment-box p-3 mb-3 border rounded">
+    <form asp-action="Create" method="post">
+        <div class="form-group">
+            <label for="commentText" class="font-weight-bold">Your Comment</label>
+            <textarea id="commentText" name="Content" class="form-control" rows="3" placeholder="Write your comment here..."></textarea>
+        </div>
+        <div class="form-group text-right">
+            <button type="submit" class="btn btn-primary">Post Comment</button>
+        </div>
+    </form>
+</div>

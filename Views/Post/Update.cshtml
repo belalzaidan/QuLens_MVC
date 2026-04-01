@@ -1,0 +1,32 @@
+@model Post
+
+<form asp-action="Update" method="post" enctype="multipart/form-data">
+    <input type="hidden" asp-for="PostId" />
+    <input type="hidden" asp-for="CreatedAt" />
+    <input type="hidden" asp-for="UserId" />
+    <input type="hidden" asp-for="ImageUrl" />
+
+    <!-- Post Content -->
+    <div class="form-group">
+        <textarea asp-for="Content" class="form-control" placeholder="What's on your mind?" rows="3"></textarea>
+        <span asp-validation-for="Content" class="text-danger"></span>
+    </div>
+
+    <!-- Image Upload Section -->
+    <div class="form-group mt-3">
+        <label for="imageFile">Upload an Image</label>
+        <input type="file" name="imageFile" id="imageFile" class="form-control" accept="image/*" />
+        <span asp-validation-for="ImageUrl" class="text-danger"></span>
+    </div>
+
+    <!-- Submit and Cancel Buttons -->
+    <div class="form-group mt-3 text-right">
+        <button type="submit" class="btn btn-primary">
+            Edit
+        </button>
+        <a href="/" class="btn btn-secondary">
+            Cancel
+        </a>
+    </div>
+</form>
+

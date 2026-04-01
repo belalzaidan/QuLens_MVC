@@ -1,0 +1,49 @@
+@model Qulens.Models.Post
+@{
+    ViewData["Title"] = "Create Post";
+
+}
+<div class="card my-3">
+    <div class="card-header">
+        <h5>Create Post</h5>
+    </div>
+    <div class="card-body">
+        <form asp-action="Create" method="post" enctype="multipart/form-data">
+            <!-- Post Content -->
+            <div class="form-group">
+                <textarea asp-for="Content" class="form-control" placeholder="What's on your mind?" rows="3"></textarea>
+                <span asp-validation-for="Content" class="text-danger"></span>
+            </div>
+
+            <!-- Image Upload Section -->
+            <div class="form-group mt-3">
+                <label for="imageFile">Upload an Image</label>
+                <input type="file" name="imageFile" id="imageFile" class="form-control" accept="image/*" />
+                <span asp-validation-for="ImageUrl" class="text-danger"></span>
+            </div>
+
+            <!-- Success or Error Messages -->
+            @if (!string.IsNullOrEmpty(ViewBag.ErrorMessage))
+            {
+                <div class="alert alert-danger" role="alert">
+                    <strong>Error:</strong> @ViewBag.ErrorMessage
+                </div>
+            }
+
+
+            @if (!ViewData.ModelState.IsValid && ViewData.ModelState["File"]?.Errors.Count > 0)
+            {
+                <div class="alert alert-danger mt-3">
+                    Please select an image file.
+                </div>
+            }
+
+            <!-- Submit Button -->
+            <div class="form-group mt-3 text-right">
+                <button type="submit" class="btn btn-primary">
+                    Post
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
