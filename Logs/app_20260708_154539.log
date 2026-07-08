@@ -1,0 +1,572 @@
+2026-07-08 15:45:39.682 +02:00 [INF] User profile is available. Using 'C:\Users\zedan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-08 15:45:39.755 +02:00 [WRN] Overriding address(es) 'http://localhost:5145'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2026-07-08 15:45:39.778 +02:00 [INF] Now listening on: https://localhost:5001
+2026-07-08 15:45:39.778 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-08 15:45:39.778 +02:00 [INF] Hosting environment: Development
+2026-07-08 15:45:39.788 +02:00 [INF] Content root path: C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC
+2026-07-08 15:46:09.228 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2026-07-08 15:46:09.310 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:46:09.336 +02:00 [INF] Route matched with {action = "Index", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:46:09.474 +02:00 [INF] Executing RedirectResult, redirecting to /User/Login.
+2026-07-08 15:46:09.478 +02:00 [INF] Executed action Qulens.Controllers.PostController.Index (Qulens) in 138.4415ms
+2026-07-08 15:46:09.480 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:46:09.484 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 257.1725ms
+2026-07-08 15:46:09.495 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/User/Login - null null
+2026-07-08 15:46:09.497 +02:00 [INF] Executing endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:46:09.500 +02:00 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Qulens.Controllers.UserController (Qulens).
+2026-07-08 15:46:09.518 +02:00 [INF] Executing ViewResult, running view Login.
+2026-07-08 15:46:09.579 +02:00 [INF] Executed ViewResult - view Login executed in 66.8894ms.
+2026-07-08 15:46:09.582 +02:00 [INF] Executed action Qulens.Controllers.UserController.Login (Qulens) in 82.4802ms
+2026-07-08 15:46:09.583 +02:00 [INF] Executed endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:46:09.587 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/User/Login - 200 null text/html; charset=utf-8 91.418ms
+2026-07-08 15:46:09.651 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/js/bootstrap.js - null null
+2026-07-08 15:46:09.655 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/js/script.js - null null
+2026-07-08 15:46:09.655 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/js/jquery.min.js - null null
+2026-07-08 15:46:09.655 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/css/style.css - null null
+2026-07-08 15:46:09.655 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/QuLens.png - null null
+2026-07-08 15:46:09.660 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/carousel_1.jpg - null null
+2026-07-08 15:46:09.695 +02:00 [INF] Sending file. Request path: '/css/style.css'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\css\style.css'
+2026-07-08 15:46:09.696 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/css/style.css - 200 5770 text/css 40.7894ms
+2026-07-08 15:46:09.700 +02:00 [INF] Sending file. Request path: '/js/script.js'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\js\script.js'
+2026-07-08 15:46:09.700 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/js/script.js - 200 403 text/javascript 45.269ms
+2026-07-08 15:46:09.700 +02:00 [INF] Sending file. Request path: '/Images/QuLens.png'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\Images\QuLens.png'
+2026-07-08 15:46:09.701 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/QuLens.png - 200 211157 image/png 45.5518ms
+2026-07-08 15:46:09.731 +02:00 [INF] Sending file. Request path: '/Images/carousel_1.jpg'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\Images\carousel_1.jpg'
+2026-07-08 15:46:09.732 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/carousel_1.jpg - 200 2354995 image/jpeg 71.9105ms
+2026-07-08 15:46:09.781 +02:00 [INF] Sending file. Request path: '/js/jquery.min.js'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\js\jquery.min.js'
+2026-07-08 15:46:09.782 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/js/jquery.min.js - 200 87535 text/javascript 127.3432ms
+2026-07-08 15:46:09.830 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/carousel_2.jpg - null null
+2026-07-08 15:46:09.838 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/carousel_3.jpg - null null
+2026-07-08 15:46:09.859 +02:00 [INF] Sending file. Request path: '/Images/carousel_3.jpg'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\Images\carousel_3.jpg'
+2026-07-08 15:46:09.860 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/carousel_3.jpg - 200 933511 image/jpeg 21.7116ms
+2026-07-08 15:46:09.861 +02:00 [INF] Sending file. Request path: '/Images/carousel_2.jpg'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\Images\carousel_2.jpg'
+2026-07-08 15:46:09.861 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/carousel_2.jpg - 200 2109644 image/jpeg 31.0941ms
+2026-07-08 15:46:09.938 +02:00 [INF] Sending file. Request path: '/js/bootstrap.js'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\js\bootstrap.js'
+2026-07-08 15:46:09.938 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/js/bootstrap.js - 200 149895 text/javascript 286.631ms
+2026-07-08 15:46:10.303 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/favicon.ico - null null
+2026-07-08 15:46:10.318 +02:00 [INF] Sending file. Request path: '/favicon.ico'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\favicon.ico'
+2026-07-08 15:46:10.318 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/favicon.ico - 200 122642 image/x-icon 15.1085ms
+2026-07-08 15:46:22.166 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/User/Create - null null
+2026-07-08 15:46:22.168 +02:00 [INF] Executing endpoint 'Qulens.Controllers.UserController.Create (Qulens)'
+2026-07-08 15:46:22.171 +02:00 [INF] Route matched with {action = "Create", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create() on controller Qulens.Controllers.UserController (Qulens).
+2026-07-08 15:46:22.173 +02:00 [INF] Executing ViewResult, running view Create.
+2026-07-08 15:46:22.191 +02:00 [INF] Executed ViewResult - view Create executed in 19.2134ms.
+2026-07-08 15:46:22.192 +02:00 [INF] Executed action Qulens.Controllers.UserController.Create (Qulens) in 20.8831ms
+2026-07-08 15:46:22.192 +02:00 [INF] Executed endpoint 'Qulens.Controllers.UserController.Create (Qulens)'
+2026-07-08 15:46:22.192 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/User/Create - 200 null text/html; charset=utf-8 26.5089ms
+2026-07-08 15:46:27.395 +02:00 [INF] Request starting HTTP/2 POST https://localhost:5001/api/Auth/login - application/x-www-form-urlencoded 213
+2026-07-08 15:46:27.396 +02:00 [INF] Executing endpoint 'Qulens.Controllers.AuthController.Login (Qulens)'
+2026-07-08 15:46:27.410 +02:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Qulens.Models.LoginModel) on controller Qulens.Controllers.AuthController (Qulens).
+2026-07-08 15:46:28.361 +02:00 [INF] Executed DbCommand (10ms) [Parameters=[@__username_0='?' (Size = 6)], CommandType='"Text"', CommandTimeout='30']
+SELECT "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Users" AS "u"
+WHERE "u"."UserName" = @__username_0
+LIMIT 1
+2026-07-08 15:46:28.452 +02:00 [INF] Executing RedirectResult, redirecting to /.
+2026-07-08 15:46:28.452 +02:00 [INF] Executed action Qulens.Controllers.AuthController.Login (Qulens) in 1042.3657ms
+2026-07-08 15:46:28.452 +02:00 [INF] Executed endpoint 'Qulens.Controllers.AuthController.Login (Qulens)'
+2026-07-08 15:46:28.456 +02:00 [INF] Request finished HTTP/2 POST https://localhost:5001/api/Auth/login - 302 0 null 1061.0516ms
+2026-07-08 15:46:28.463 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2026-07-08 15:46:28.464 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:46:28.464 +02:00 [INF] Route matched with {action = "Index", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:46:28.522 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId", "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Posts" AS "p"
+INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+ORDER BY "p"."CreatedAt" DESC
+2026-07-08 15:46:28.560 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:46:28.569 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:46:28.570 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:46:28.571 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:46:28.574 +02:00 [INF] Executing ViewResult, running view Index.
+2026-07-08 15:46:28.647 +02:00 [INF] Executed ViewResult - view Index executed in 75.5825ms.
+2026-07-08 15:46:28.648 +02:00 [INF] Executed action Qulens.Controllers.PostController.Index (Qulens) in 183.2582ms
+2026-07-08 15:46:28.648 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:46:28.648 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 184.549ms
+2026-07-08 15:46:28.724 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/defaultUserImage.png - null null
+2026-07-08 15:46:28.741 +02:00 [INF] Sending file. Request path: '/Images/defaultUserImage.png'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\Images\defaultUserImage.png'
+2026-07-08 15:46:28.742 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/defaultUserImage.png - 200 422516 image/png 17.8176ms
+2026-07-08 15:46:28.746 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - null null
+2026-07-08 15:46:28.747 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/uploads/cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg - null null
+2026-07-08 15:46:28.748 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/uploads/72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png - null null
+2026-07-08 15:46:28.748 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - 404 0 null 1.9615ms
+2026-07-08 15:46:28.750 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/wwwroot/css/style.css, Response status code: 404
+2026-07-08 15:46:28.760 +02:00 [INF] Sending file. Request path: '/uploads/cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\uploads\cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg'
+2026-07-08 15:46:28.760 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/uploads/cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg - 200 94603 image/jpeg 12.7614ms
+2026-07-08 15:46:28.762 +02:00 [INF] Sending file. Request path: '/uploads/72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\uploads\72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png'
+2026-07-08 15:46:28.763 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/uploads/72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png - 200 439205 image/png 14.7052ms
+2026-07-08 15:47:53.688 +02:00 [INF] Request starting HTTP/2 POST https://localhost:5001/Post/Create - multipart/form-data; boundary=----WebKitFormBoundaryyZ9OB74qUZM5ZAAJ 573574
+2026-07-08 15:47:53.689 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Create (Qulens)'
+2026-07-08 15:47:53.698 +02:00 [INF] Route matched with {action = "Create", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Create(Qulens.Models.Post, Microsoft.AspNetCore.Http.IFormFile) on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:47:53.731 +02:00 [INF] Post.UserId: {Post.UserId}
+2026-07-08 15:47:53.794 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Users" AS "u"
+WHERE "u"."UserId" = @__p_0
+LIMIT 1
+2026-07-08 15:47:53.794 +02:00 [INF] User: Qulens.Models.User
+2026-07-08 15:47:53.794 +02:00 [INF] User is not null when creating post
+2026-07-08 15:47:53.795 +02:00 [INF] User.Posts: {User.Posts}
+2026-07-08 15:47:53.905 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 36), @p1='?' (DbType = DateTime), @p2='?' (Size = 79), @p3='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Posts" ("Content", "CreatedAt", "ImageUrl", "UserId")
+VALUES (@p0, @p1, @p2, @p3)
+RETURNING "PostId";
+2026-07-08 15:47:53.928 +02:00 [INF] Executing RedirectResult, redirecting to /.
+2026-07-08 15:47:53.928 +02:00 [INF] Executed action Qulens.Controllers.PostController.Create (Qulens) in 229.9517ms
+2026-07-08 15:47:53.929 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Create (Qulens)'
+2026-07-08 15:47:53.930 +02:00 [INF] Request finished HTTP/2 POST https://localhost:5001/Post/Create - 302 0 null 241.8343ms
+2026-07-08 15:47:53.937 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2026-07-08 15:47:53.937 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:47:53.938 +02:00 [INF] Route matched with {action = "Index", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:47:53.940 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId", "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Posts" AS "p"
+INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+ORDER BY "p"."CreatedAt" DESC
+2026-07-08 15:47:53.942 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:47:53.943 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:47:53.944 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:47:53.944 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:47:53.945 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:47:53.945 +02:00 [INF] Executing ViewResult, running view Index.
+2026-07-08 15:47:53.950 +02:00 [INF] Executed ViewResult - view Index executed in 4.9235ms.
+2026-07-08 15:47:53.950 +02:00 [INF] Executed action Qulens.Controllers.PostController.Index (Qulens) in 12.3729ms
+2026-07-08 15:47:53.950 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:47:53.950 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 13.3437ms
+2026-07-08 15:47:54.036 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/js/bootstrap.js - null null
+2026-07-08 15:47:54.038 +02:00 [INF] The file /js/bootstrap.js was not modified
+2026-07-08 15:47:54.038 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/js/bootstrap.js - 304 null text/javascript 2.505ms
+2026-07-08 15:47:54.043 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/js/jquery.min.js - null null
+2026-07-08 15:47:54.043 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/js/script.js - null null
+2026-07-08 15:47:54.043 +02:00 [INF] The file /js/jquery.min.js was not modified
+2026-07-08 15:47:54.043 +02:00 [INF] The file /js/script.js was not modified
+2026-07-08 15:47:54.043 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/js/jquery.min.js - 304 null text/javascript 0.7618ms
+2026-07-08 15:47:54.043 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/js/script.js - 304 null text/javascript 0.6511ms
+2026-07-08 15:47:54.044 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/css/style.css - null null
+2026-07-08 15:47:54.044 +02:00 [INF] The file /css/style.css was not modified
+2026-07-08 15:47:54.044 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/QuLens.png - null null
+2026-07-08 15:47:54.044 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/css/style.css - 304 null text/css 0.3996ms
+2026-07-08 15:47:54.044 +02:00 [INF] The file /Images/QuLens.png was not modified
+2026-07-08 15:47:54.044 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/QuLens.png - 304 null image/png 0.3186ms
+2026-07-08 15:47:54.044 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/defaultUserImage.png - null null
+2026-07-08 15:47:54.045 +02:00 [INF] The file /Images/defaultUserImage.png was not modified
+2026-07-08 15:47:54.045 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/defaultUserImage.png - 304 null image/png 0.2786ms
+2026-07-08 15:47:54.094 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - null null
+2026-07-08 15:47:54.095 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - 404 0 null 1.0096ms
+2026-07-08 15:47:54.095 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/uploads/81f5fe4a-2969-4886-861c-d8198f95acef_Skjermbilde 2024-10-03 203347.png - null null
+2026-07-08 15:47:54.095 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/wwwroot/css/style.css, Response status code: 404
+2026-07-08 15:47:54.099 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/uploads/cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg - null null
+2026-07-08 15:47:54.099 +02:00 [INF] The file /uploads/cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg was not modified
+2026-07-08 15:47:54.100 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/uploads/cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg - 304 null image/jpeg 1.0754ms
+2026-07-08 15:47:54.101 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/uploads/72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png - null null
+2026-07-08 15:47:54.101 +02:00 [INF] The file /uploads/72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png was not modified
+2026-07-08 15:47:54.101 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/uploads/72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png - 304 null image/png 0.5978ms
+2026-07-08 15:47:54.107 +02:00 [INF] Sending file. Request path: '/uploads/81f5fe4a-2969-4886-861c-d8198f95acef_Skjermbilde 2024-10-03 203347.png'. Physical path: 'C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC\wwwroot\uploads\81f5fe4a-2969-4886-861c-d8198f95acef_Skjermbilde 2024-10-03 203347.png'
+2026-07-08 15:47:54.108 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/uploads/81f5fe4a-2969-4886-861c-d8198f95acef_Skjermbilde 2024-10-03 203347.png - 200 572963 image/png 12.225ms
+2026-07-08 15:48:13.258 +02:00 [INF] Request starting HTTP/2 POST https://localhost:5001/Comment/CreateComment - application/x-www-form-urlencoded 215
+2026-07-08 15:48:13.259 +02:00 [INF] Executing endpoint 'Qulens.Controllers.CommentController.Createcomment (Qulens)'
+2026-07-08 15:48:13.261 +02:00 [INF] Route matched with {action = "Createcomment", controller = "Comment"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Createcomment(Qulens.Models.Comment) on controller Qulens.Controllers.CommentController (Qulens).
+2026-07-08 15:48:13.268 +02:00 [WRN] postContent: Kylian Dictator
+2026-07-08 15:48:13.277 +02:00 [INF] Executed DbCommand (2ms) [Parameters=[@p0='?' (Size = 15), @p1='?' (DbType = Int32), @p2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO "Comments" ("Content", "PostId", "UserId")
+VALUES (@p0, @p1, @p2)
+RETURNING "CommentId";
+2026-07-08 15:48:13.286 +02:00 [INF] Executing RedirectResult, redirecting to /.
+2026-07-08 15:48:13.286 +02:00 [INF] Executed action Qulens.Controllers.CommentController.Createcomment (Qulens) in 24.494ms
+2026-07-08 15:48:13.286 +02:00 [INF] Executed endpoint 'Qulens.Controllers.CommentController.Createcomment (Qulens)'
+2026-07-08 15:48:13.286 +02:00 [INF] Request finished HTTP/2 POST https://localhost:5001/Comment/CreateComment - 302 0 null 27.7288ms
+2026-07-08 15:48:13.296 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2026-07-08 15:48:13.296 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:48:13.296 +02:00 [INF] Route matched with {action = "Index", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:48:13.299 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId", "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Posts" AS "p"
+INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+ORDER BY "p"."CreatedAt" DESC
+2026-07-08 15:48:13.301 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:13.302 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:13.302 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:13.303 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:13.303 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:13.303 +02:00 [INF] Executing ViewResult, running view Index.
+2026-07-08 15:48:13.309 +02:00 [INF] Executed ViewResult - view Index executed in 5.0073ms.
+2026-07-08 15:48:13.309 +02:00 [INF] Executed action Qulens.Controllers.PostController.Index (Qulens) in 12.3987ms
+2026-07-08 15:48:13.309 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:48:13.309 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 13.2024ms
+2026-07-08 15:48:13.398 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - null null
+2026-07-08 15:48:13.400 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - 404 0 null 1.0962ms
+2026-07-08 15:48:13.400 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/wwwroot/css/style.css, Response status code: 404
+2026-07-08 15:48:13.407 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/uploads/81f5fe4a-2969-4886-861c-d8198f95acef_Skjermbilde 2024-10-03 203347.png - null null
+2026-07-08 15:48:13.408 +02:00 [INF] The file /uploads/81f5fe4a-2969-4886-861c-d8198f95acef_Skjermbilde 2024-10-03 203347.png was not modified
+2026-07-08 15:48:13.408 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/uploads/81f5fe4a-2969-4886-861c-d8198f95acef_Skjermbilde 2024-10-03 203347.png - 304 null image/png 1.1454ms
+2026-07-08 15:48:20.001 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Post/Delete/5 - null null
+2026-07-08 15:48:20.003 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Delete (Qulens)'
+2026-07-08 15:48:20.007 +02:00 [INF] Route matched with {action = "Delete", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(Int32) on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:48:20.017 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId"
+FROM "Posts" AS "p"
+WHERE "p"."PostId" = @__p_0
+LIMIT 1
+2026-07-08 15:48:20.018 +02:00 [INF] Executing ViewResult, running view Delete.
+2026-07-08 15:48:20.025 +02:00 [INF] Executed ViewResult - view Delete executed in 7.6048ms.
+2026-07-08 15:48:20.025 +02:00 [INF] Executed action Qulens.Controllers.PostController.Delete (Qulens) in 17.654ms
+2026-07-08 15:48:20.025 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Delete (Qulens)'
+2026-07-08 15:48:20.025 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Post/Delete/5 - 200 null text/html; charset=utf-8 24.1878ms
+2026-07-08 15:48:23.049 +02:00 [INF] Request starting HTTP/2 POST https://localhost:5001/Post/DeleteConfirmed/5 - application/x-www-form-urlencoded 191
+2026-07-08 15:48:23.049 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.DeleteConfirmed (Qulens)'
+2026-07-08 15:48:23.053 +02:00 [INF] Route matched with {action = "DeleteConfirmed", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] DeleteConfirmed(Int32) on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:48:23.058 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId"
+FROM "Posts" AS "p"
+WHERE "p"."PostId" = @__p_0
+LIMIT 1
+2026-07-08 15:48:23.069 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT EXISTS (
+    SELECT 1
+    FROM "Comments" AS "c"
+    WHERE "c"."PostId" = @__id_0)
+2026-07-08 15:48:23.078 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__id_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__id_0
+2026-07-08 15:48:23.095 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Comments"
+WHERE "CommentId" = @p0
+RETURNING 1;
+2026-07-08 15:48:23.096 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+DELETE FROM "Posts"
+WHERE "PostId" = @p0
+RETURNING 1;
+2026-07-08 15:48:23.108 +02:00 [INF] Executing RedirectResult, redirecting to /.
+2026-07-08 15:48:23.109 +02:00 [INF] Executed action Qulens.Controllers.PostController.DeleteConfirmed (Qulens) in 55.7909ms
+2026-07-08 15:48:23.109 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.DeleteConfirmed (Qulens)'
+2026-07-08 15:48:23.109 +02:00 [INF] Request finished HTTP/2 POST https://localhost:5001/Post/DeleteConfirmed/5 - 302 0 null 59.9519ms
+2026-07-08 15:48:23.114 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2026-07-08 15:48:23.115 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:48:23.115 +02:00 [INF] Route matched with {action = "Index", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:48:23.116 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId", "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Posts" AS "p"
+INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+ORDER BY "p"."CreatedAt" DESC
+2026-07-08 15:48:23.117 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:23.118 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:23.119 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:23.120 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:23.120 +02:00 [INF] Executing ViewResult, running view Index.
+2026-07-08 15:48:23.121 +02:00 [INF] Executed ViewResult - view Index executed in 1.2526ms.
+2026-07-08 15:48:23.121 +02:00 [INF] Executed action Qulens.Controllers.PostController.Index (Qulens) in 6.4196ms
+2026-07-08 15:48:23.121 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:48:23.121 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 7.072ms
+2026-07-08 15:48:23.218 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - null null
+2026-07-08 15:48:23.218 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - 404 0 null 0.705ms
+2026-07-08 15:48:23.218 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/wwwroot/css/style.css, Response status code: 404
+2026-07-08 15:48:27.445 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Profile/Search?profileName=Student - null null
+2026-07-08 15:48:27.446 +02:00 [INF] Executing endpoint 'Qulens.Controllers.ProfileController.Search (Qulens)'
+2026-07-08 15:48:27.449 +02:00 [INF] Route matched with {action = "Search", controller = "Profile"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Search(System.String) on controller Qulens.Controllers.ProfileController (Qulens).
+2026-07-08 15:48:27.479 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__ToLower_0='?' (Size = 7)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."ProfileId", "p"."Address", "p"."Bio", "p"."BirthDate", "p"."ImageUrl", "p"."ProfileName", "p"."ProfileUpdatedAt", "p"."UserId"
+FROM "Profiles" AS "p"
+WHERE instr(lower("p"."ProfileName"), @__ToLower_0) > 0
+2026-07-08 15:48:27.492 +02:00 [INF] Executing ViewResult, running view Search.
+2026-07-08 15:48:27.502 +02:00 [INF] Executed ViewResult - view Search executed in 10.4592ms.
+2026-07-08 15:48:27.502 +02:00 [INF] Executed action Qulens.Controllers.ProfileController.Search (Qulens) in 52.9897ms
+2026-07-08 15:48:27.502 +02:00 [INF] Executed endpoint 'Qulens.Controllers.ProfileController.Search (Qulens)'
+2026-07-08 15:48:27.502 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Profile/Search?profileName=Student - 200 null text/html; charset=utf-8 57.141ms
+2026-07-08 15:48:28.708 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Profile/Details?id=1 - null null
+2026-07-08 15:48:28.709 +02:00 [INF] Executing endpoint 'Qulens.Controllers.ProfileController.Details (Qulens)'
+2026-07-08 15:48:28.713 +02:00 [INF] Route matched with {action = "Details", controller = "Profile"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Details(Int32) on controller Qulens.Controllers.ProfileController (Qulens).
+2026-07-08 15:48:28.720 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."ProfileId", "p"."Address", "p"."Bio", "p"."BirthDate", "p"."ImageUrl", "p"."ProfileName", "p"."ProfileUpdatedAt", "p"."UserId"
+FROM "Profiles" AS "p"
+WHERE "p"."ProfileId" = @__p_0
+LIMIT 1
+2026-07-08 15:48:28.757 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__UserId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."ProfileId", "t"."Address", "t"."Bio", "t"."BirthDate", "t"."ImageUrl", "t"."ProfileName", "t"."ProfileUpdatedAt", "t"."UserId", "t"."UserId0", "t"."Email", "t"."Password", "t"."PhoneNumber", "t"."UserCreatedAt", "t"."UserName", "p0"."PostId", "p0"."Content", "p0"."CreatedAt", "p0"."ImageUrl", "p0"."UserId"
+FROM (
+    SELECT "p"."ProfileId", "p"."Address", "p"."Bio", "p"."BirthDate", "p"."ImageUrl", "p"."ProfileName", "p"."ProfileUpdatedAt", "p"."UserId", "u"."UserId" AS "UserId0", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+    FROM "Profiles" AS "p"
+    INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+    WHERE "p"."UserId" = @__UserId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "Posts" AS "p0" ON "t"."UserId0" = "p0"."UserId"
+ORDER BY "t"."ProfileId", "t"."UserId0"
+2026-07-08 15:48:28.761 +02:00 [INF] ProfileId from controller: 4
+2026-07-08 15:48:28.767 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId", "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Posts" AS "p"
+INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+WHERE "p"."UserId" = @__userId_0
+ORDER BY "p"."CreatedAt" DESC
+2026-07-08 15:48:28.768 +02:00 [INF] Executing ViewResult, running view Details.
+2026-07-08 15:48:28.778 +02:00 [INF] Executed ViewResult - view Details executed in 10.4869ms.
+2026-07-08 15:48:28.779 +02:00 [INF] Executed action Qulens.Controllers.ProfileController.Details (Qulens) in 65.4915ms
+2026-07-08 15:48:28.779 +02:00 [INF] Executed endpoint 'Qulens.Controllers.ProfileController.Details (Qulens)'
+2026-07-08 15:48:28.779 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Profile/Details?id=1 - 200 null text/html; charset=utf-8 71.0476ms
+2026-07-08 15:48:38.899 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Profile/Details?id=2 - null null
+2026-07-08 15:48:38.899 +02:00 [INF] Executing endpoint 'Qulens.Controllers.ProfileController.Details (Qulens)'
+2026-07-08 15:48:38.900 +02:00 [INF] Route matched with {action = "Details", controller = "Profile"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Details(Int32) on controller Qulens.Controllers.ProfileController (Qulens).
+2026-07-08 15:48:38.901 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."ProfileId", "p"."Address", "p"."Bio", "p"."BirthDate", "p"."ImageUrl", "p"."ProfileName", "p"."ProfileUpdatedAt", "p"."UserId"
+FROM "Profiles" AS "p"
+WHERE "p"."ProfileId" = @__p_0
+LIMIT 1
+2026-07-08 15:48:38.902 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__UserId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."ProfileId", "t"."Address", "t"."Bio", "t"."BirthDate", "t"."ImageUrl", "t"."ProfileName", "t"."ProfileUpdatedAt", "t"."UserId", "t"."UserId0", "t"."Email", "t"."Password", "t"."PhoneNumber", "t"."UserCreatedAt", "t"."UserName", "p0"."PostId", "p0"."Content", "p0"."CreatedAt", "p0"."ImageUrl", "p0"."UserId"
+FROM (
+    SELECT "p"."ProfileId", "p"."Address", "p"."Bio", "p"."BirthDate", "p"."ImageUrl", "p"."ProfileName", "p"."ProfileUpdatedAt", "p"."UserId", "u"."UserId" AS "UserId0", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+    FROM "Profiles" AS "p"
+    INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+    WHERE "p"."UserId" = @__UserId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "Posts" AS "p0" ON "t"."UserId0" = "p0"."UserId"
+ORDER BY "t"."ProfileId", "t"."UserId0"
+2026-07-08 15:48:38.903 +02:00 [INF] ProfileId from controller: 4
+2026-07-08 15:48:38.903 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId", "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Posts" AS "p"
+INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+WHERE "p"."UserId" = @__userId_0
+ORDER BY "p"."CreatedAt" DESC
+2026-07-08 15:48:38.904 +02:00 [INF] Executing ViewResult, running view Details.
+2026-07-08 15:48:38.906 +02:00 [INF] Executed ViewResult - view Details executed in 1.8753ms.
+2026-07-08 15:48:38.906 +02:00 [INF] Executed action Qulens.Controllers.ProfileController.Details (Qulens) in 6.2535ms
+2026-07-08 15:48:38.906 +02:00 [INF] Executed endpoint 'Qulens.Controllers.ProfileController.Details (Qulens)'
+2026-07-08 15:48:38.906 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Profile/Details?id=2 - 200 null text/html; charset=utf-8 7.1312ms
+2026-07-08 15:48:42.295 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Profile/Details?id=3 - null null
+2026-07-08 15:48:42.296 +02:00 [INF] Executing endpoint 'Qulens.Controllers.ProfileController.Details (Qulens)'
+2026-07-08 15:48:42.296 +02:00 [INF] Route matched with {action = "Details", controller = "Profile"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Details(Int32) on controller Qulens.Controllers.ProfileController (Qulens).
+2026-07-08 15:48:42.298 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__p_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."ProfileId", "p"."Address", "p"."Bio", "p"."BirthDate", "p"."ImageUrl", "p"."ProfileName", "p"."ProfileUpdatedAt", "p"."UserId"
+FROM "Profiles" AS "p"
+WHERE "p"."ProfileId" = @__p_0
+LIMIT 1
+2026-07-08 15:48:42.300 +02:00 [INF] Executed DbCommand (1ms) [Parameters=[@__UserId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "t"."ProfileId", "t"."Address", "t"."Bio", "t"."BirthDate", "t"."ImageUrl", "t"."ProfileName", "t"."ProfileUpdatedAt", "t"."UserId", "t"."UserId0", "t"."Email", "t"."Password", "t"."PhoneNumber", "t"."UserCreatedAt", "t"."UserName", "p0"."PostId", "p0"."Content", "p0"."CreatedAt", "p0"."ImageUrl", "p0"."UserId"
+FROM (
+    SELECT "p"."ProfileId", "p"."Address", "p"."Bio", "p"."BirthDate", "p"."ImageUrl", "p"."ProfileName", "p"."ProfileUpdatedAt", "p"."UserId", "u"."UserId" AS "UserId0", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+    FROM "Profiles" AS "p"
+    INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+    WHERE "p"."UserId" = @__UserId_0
+    LIMIT 1
+) AS "t"
+LEFT JOIN "Posts" AS "p0" ON "t"."UserId0" = "p0"."UserId"
+ORDER BY "t"."ProfileId", "t"."UserId0"
+2026-07-08 15:48:42.301 +02:00 [INF] ProfileId from controller: 4
+2026-07-08 15:48:42.302 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId", "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Posts" AS "p"
+INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+WHERE "p"."UserId" = @__userId_0
+ORDER BY "p"."CreatedAt" DESC
+2026-07-08 15:48:42.303 +02:00 [INF] Executing ViewResult, running view Details.
+2026-07-08 15:48:42.305 +02:00 [INF] Executed ViewResult - view Details executed in 1.8946ms.
+2026-07-08 15:48:42.305 +02:00 [INF] Executed action Qulens.Controllers.ProfileController.Details (Qulens) in 8.8152ms
+2026-07-08 15:48:42.305 +02:00 [INF] Executed endpoint 'Qulens.Controllers.ProfileController.Details (Qulens)'
+2026-07-08 15:48:42.305 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Profile/Details?id=3 - 200 null text/html; charset=utf-8 9.7422ms
+2026-07-08 15:48:55.439 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2026-07-08 15:48:55.439 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:48:55.440 +02:00 [INF] Route matched with {action = "Index", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:48:55.441 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT "p"."PostId", "p"."Content", "p"."CreatedAt", "p"."ImageUrl", "p"."UserId", "u"."UserId", "u"."Email", "u"."Password", "u"."PhoneNumber", "u"."UserCreatedAt", "u"."UserName"
+FROM "Posts" AS "p"
+INNER JOIN "Users" AS "u" ON "p"."UserId" = "u"."UserId"
+ORDER BY "p"."CreatedAt" DESC
+2026-07-08 15:48:55.443 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:55.444 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:55.445 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:55.446 +02:00 [INF] Executed DbCommand (0ms) [Parameters=[@__postId_0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT "c"."CommentId", "c"."Content", "c"."PostId", "c"."UserId"
+FROM "Comments" AS "c"
+WHERE "c"."PostId" = @__postId_0
+2026-07-08 15:48:55.447 +02:00 [INF] Executing ViewResult, running view Index.
+2026-07-08 15:48:55.449 +02:00 [INF] Executed ViewResult - view Index executed in 1.7935ms.
+2026-07-08 15:48:55.449 +02:00 [INF] Executed action Qulens.Controllers.PostController.Index (Qulens) in 9.2932ms
+2026-07-08 15:48:55.449 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:48:55.449 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 200 null text/html; charset=utf-8 10.2785ms
+2026-07-08 15:48:55.590 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/js/bootstrap.js - null null
+2026-07-08 15:48:55.591 +02:00 [INF] The file /js/bootstrap.js was not modified
+2026-07-08 15:48:55.591 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/js/bootstrap.js - 304 null text/javascript 0.6854ms
+2026-07-08 15:48:55.596 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/js/jquery.min.js - null null
+2026-07-08 15:48:55.597 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/js/script.js - null null
+2026-07-08 15:48:55.597 +02:00 [INF] The file /js/jquery.min.js was not modified
+2026-07-08 15:48:55.597 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/js/jquery.min.js - 304 null text/javascript 0.633ms
+2026-07-08 15:48:55.597 +02:00 [INF] The file /js/script.js was not modified
+2026-07-08 15:48:55.597 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/js/script.js - 304 null text/javascript 0.3831ms
+2026-07-08 15:48:55.599 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/css/style.css - null null
+2026-07-08 15:48:55.600 +02:00 [INF] The file /css/style.css was not modified
+2026-07-08 15:48:55.600 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/css/style.css - 304 null text/css 0.5055ms
+2026-07-08 15:48:55.600 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/QuLens.png - null null
+2026-07-08 15:48:55.600 +02:00 [INF] The file /Images/QuLens.png was not modified
+2026-07-08 15:48:55.600 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/QuLens.png - 304 null image/png 0.3548ms
+2026-07-08 15:48:55.600 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/defaultUserImage.png - null null
+2026-07-08 15:48:55.601 +02:00 [INF] The file /Images/defaultUserImage.png was not modified
+2026-07-08 15:48:55.601 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/defaultUserImage.png - 304 null image/png 0.2753ms
+2026-07-08 15:48:55.601 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/uploads/cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg - null null
+2026-07-08 15:48:55.601 +02:00 [INF] The file /uploads/cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg was not modified
+2026-07-08 15:48:55.601 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/uploads/cced3022-9517-4e12-96e7-ae0ef1ed4255_fresh-colorful-wallpapers-resolutions-minimum-4k-and-above-v0-hrqp1iwg9q8b1.jpg - 304 null image/jpeg 0.2716ms
+2026-07-08 15:48:55.609 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/uploads/72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png - null null
+2026-07-08 15:48:55.610 +02:00 [INF] The file /uploads/72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png was not modified
+2026-07-08 15:48:55.610 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/uploads/72ff2a14-736d-4810-8e02-37f5a33c145e_Screenshot from 2024-12-02 10-38-47.png - 304 null image/png 0.6156ms
+2026-07-08 15:48:55.646 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - null null
+2026-07-08 15:48:55.647 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/wwwroot/css/style.css - 404 0 null 0.6178ms
+2026-07-08 15:48:55.647 +02:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:5001/wwwroot/css/style.css, Response status code: 404
+2026-07-08 15:49:02.219 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/api/Auth - null null
+2026-07-08 15:49:02.219 +02:00 [INF] Executing endpoint 'Qulens.Controllers.AuthController.Logout (Qulens)'
+2026-07-08 15:49:02.221 +02:00 [INF] Route matched with {action = "Logout", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Logout() on controller Qulens.Controllers.AuthController (Qulens).
+2026-07-08 15:49:02.222 +02:00 [INF] Executing RedirectResult, redirecting to /User/Login.
+2026-07-08 15:49:02.223 +02:00 [INF] Executed action Qulens.Controllers.AuthController.Logout (Qulens) in 1.2297ms
+2026-07-08 15:49:02.223 +02:00 [INF] Executed endpoint 'Qulens.Controllers.AuthController.Logout (Qulens)'
+2026-07-08 15:49:02.223 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/api/Auth - 302 0 null 3.8469ms
+2026-07-08 15:49:02.229 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/User/Login - null null
+2026-07-08 15:49:02.230 +02:00 [INF] Executing endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:02.230 +02:00 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Qulens.Controllers.UserController (Qulens).
+2026-07-08 15:49:02.230 +02:00 [INF] Executing ViewResult, running view Login.
+2026-07-08 15:49:02.233 +02:00 [INF] Executed ViewResult - view Login executed in 2.2973ms.
+2026-07-08 15:49:02.233 +02:00 [INF] Executed action Qulens.Controllers.UserController.Login (Qulens) in 3.0509ms
+2026-07-08 15:49:02.233 +02:00 [INF] Executed endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:02.233 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/User/Login - 200 null text/html; charset=utf-8 3.8064ms
+2026-07-08 15:49:02.327 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/carousel_1.jpg - null null
+2026-07-08 15:49:02.327 +02:00 [INF] The file /Images/carousel_1.jpg was not modified
+2026-07-08 15:49:02.328 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/carousel_1.jpg - 304 null image/jpeg 0.5793ms
+2026-07-08 15:49:02.342 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/carousel_2.jpg - null null
+2026-07-08 15:49:02.343 +02:00 [INF] The file /Images/carousel_2.jpg was not modified
+2026-07-08 15:49:02.343 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/carousel_2.jpg - 304 null image/jpeg 0.3587ms
+2026-07-08 15:49:02.370 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/Images/carousel_3.jpg - null null
+2026-07-08 15:49:02.370 +02:00 [INF] The file /Images/carousel_3.jpg was not modified
+2026-07-08 15:49:02.370 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/Images/carousel_3.jpg - 304 null image/jpeg 0.5426ms
+2026-07-08 15:49:04.625 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2026-07-08 15:49:04.626 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:49:04.626 +02:00 [INF] Route matched with {action = "Index", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:49:04.626 +02:00 [INF] Executing RedirectResult, redirecting to /User/Login.
+2026-07-08 15:49:04.626 +02:00 [INF] Executed action Qulens.Controllers.PostController.Index (Qulens) in 0.2692ms
+2026-07-08 15:49:04.626 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:49:04.626 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 0.9777ms
+2026-07-08 15:49:04.634 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/User/Login - null null
+2026-07-08 15:49:04.634 +02:00 [INF] Executing endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:04.634 +02:00 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Qulens.Controllers.UserController (Qulens).
+2026-07-08 15:49:04.635 +02:00 [INF] Executing ViewResult, running view Login.
+2026-07-08 15:49:04.636 +02:00 [INF] Executed ViewResult - view Login executed in 1.819ms.
+2026-07-08 15:49:04.636 +02:00 [INF] Executed action Qulens.Controllers.UserController.Login (Qulens) in 2.285ms
+2026-07-08 15:49:04.636 +02:00 [INF] Executed endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:04.637 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/User/Login - 200 null text/html; charset=utf-8 3.1777ms
+2026-07-08 15:49:05.324 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2026-07-08 15:49:05.325 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:49:05.325 +02:00 [INF] Route matched with {action = "Index", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:49:05.326 +02:00 [INF] Executing RedirectResult, redirecting to /User/Login.
+2026-07-08 15:49:05.326 +02:00 [INF] Executed action Qulens.Controllers.PostController.Index (Qulens) in 0.7571ms
+2026-07-08 15:49:05.326 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:49:05.326 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 1.4871ms
+2026-07-08 15:49:05.332 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/User/Login - null null
+2026-07-08 15:49:05.332 +02:00 [INF] Executing endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:05.332 +02:00 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Qulens.Controllers.UserController (Qulens).
+2026-07-08 15:49:05.332 +02:00 [INF] Executing ViewResult, running view Login.
+2026-07-08 15:49:05.333 +02:00 [INF] Executed ViewResult - view Login executed in 0.9664ms.
+2026-07-08 15:49:05.333 +02:00 [INF] Executed action Qulens.Controllers.UserController.Login (Qulens) in 1.3353ms
+2026-07-08 15:49:05.334 +02:00 [INF] Executed endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:05.334 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/User/Login - 200 null text/html; charset=utf-8 2.0377ms
+2026-07-08 15:49:07.474 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/ - null null
+2026-07-08 15:49:07.474 +02:00 [INF] Executing endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:49:07.474 +02:00 [INF] Route matched with {action = "Index", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Index() on controller Qulens.Controllers.PostController (Qulens).
+2026-07-08 15:49:07.474 +02:00 [INF] Executing RedirectResult, redirecting to /User/Login.
+2026-07-08 15:49:07.474 +02:00 [INF] Executed action Qulens.Controllers.PostController.Index (Qulens) in 0.2863ms
+2026-07-08 15:49:07.474 +02:00 [INF] Executed endpoint 'Qulens.Controllers.PostController.Index (Qulens)'
+2026-07-08 15:49:07.474 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/ - 302 0 null 0.8647ms
+2026-07-08 15:49:07.480 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/User/Login - null null
+2026-07-08 15:49:07.481 +02:00 [INF] Executing endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:07.481 +02:00 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Qulens.Controllers.UserController (Qulens).
+2026-07-08 15:49:07.481 +02:00 [INF] Executing ViewResult, running view Login.
+2026-07-08 15:49:07.483 +02:00 [INF] Executed ViewResult - view Login executed in 1.1645ms.
+2026-07-08 15:49:07.483 +02:00 [INF] Executed action Qulens.Controllers.UserController.Login (Qulens) in 1.593ms
+2026-07-08 15:49:07.483 +02:00 [INF] Executed endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:07.483 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/User/Login - 200 null text/html; charset=utf-8 2.6468ms
+2026-07-08 15:49:12.889 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/User/Login - null null
+2026-07-08 15:49:12.889 +02:00 [INF] Executing endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:12.889 +02:00 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Qulens.Controllers.UserController (Qulens).
+2026-07-08 15:49:12.890 +02:00 [INF] Executing ViewResult, running view Login.
+2026-07-08 15:49:12.891 +02:00 [INF] Executed ViewResult - view Login executed in 1.3334ms.
+2026-07-08 15:49:12.891 +02:00 [INF] Executed action Qulens.Controllers.UserController.Login (Qulens) in 1.8609ms
+2026-07-08 15:49:12.891 +02:00 [INF] Executed endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:12.891 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/User/Login - 200 null text/html; charset=utf-8 2.7552ms
+2026-07-08 15:49:15.799 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/User/Create - null null
+2026-07-08 15:49:15.799 +02:00 [INF] Executing endpoint 'Qulens.Controllers.UserController.Create (Qulens)'
+2026-07-08 15:49:15.799 +02:00 [INF] Route matched with {action = "Create", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Create() on controller Qulens.Controllers.UserController (Qulens).
+2026-07-08 15:49:15.800 +02:00 [INF] Executing ViewResult, running view Create.
+2026-07-08 15:49:15.802 +02:00 [INF] Executed ViewResult - view Create executed in 1.9622ms.
+2026-07-08 15:49:15.802 +02:00 [INF] Executed action Qulens.Controllers.UserController.Create (Qulens) in 2.3094ms
+2026-07-08 15:49:15.802 +02:00 [INF] Executed endpoint 'Qulens.Controllers.UserController.Create (Qulens)'
+2026-07-08 15:49:15.802 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/User/Create - 200 null text/html; charset=utf-8 3.0809ms
+2026-07-08 15:49:17.136 +02:00 [INF] Request starting HTTP/2 GET https://localhost:5001/User/Login - null null
+2026-07-08 15:49:17.136 +02:00 [INF] Executing endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:17.136 +02:00 [INF] Route matched with {action = "Login", controller = "User"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login() on controller Qulens.Controllers.UserController (Qulens).
+2026-07-08 15:49:17.137 +02:00 [INF] Executing ViewResult, running view Login.
+2026-07-08 15:49:17.138 +02:00 [INF] Executed ViewResult - view Login executed in 0.807ms.
+2026-07-08 15:49:17.138 +02:00 [INF] Executed action Qulens.Controllers.UserController.Login (Qulens) in 1.1001ms
+2026-07-08 15:49:17.138 +02:00 [INF] Executed endpoint 'Qulens.Controllers.UserController.Login (Qulens)'
+2026-07-08 15:49:17.138 +02:00 [INF] Request finished HTTP/2 GET https://localhost:5001/User/Login - 200 null text/html; charset=utf-8 1.7524ms
+2026-07-08 15:49:38.169 +02:00 [INF] Application is shutting down...

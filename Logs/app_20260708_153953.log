@@ -1,0 +1,9 @@
+2026-07-08 15:39:53.401 +02:00 [INF] User profile is available. Using 'C:\Users\zedan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-07-08 15:39:53.478 +02:00 [INF] Creating key {ebc359d5-2af8-470a-b679-77e00a18304a} with creation date 2026-07-08 13:39:53Z, activation date 2026-07-08 13:39:53Z, and expiration date 2026-10-06 13:39:53Z.
+2026-07-08 15:39:53.484 +02:00 [INF] Writing data to file 'C:\Users\zedan\AppData\Local\ASP.NET\DataProtection-Keys\key-ebc359d5-2af8-470a-b679-77e00a18304a.xml'.
+2026-07-08 15:39:53.554 +02:00 [WRN] Overriding address(es) 'http://localhost:5145'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2026-07-08 15:39:53.577 +02:00 [INF] Now listening on: https://localhost:5001
+2026-07-08 15:39:53.577 +02:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-07-08 15:39:53.578 +02:00 [INF] Hosting environment: Development
+2026-07-08 15:39:53.578 +02:00 [INF] Content root path: C:\Users\zedan\Desktop\qulens vercel\QuLens_MVC
+2026-07-08 15:40:47.249 +02:00 [INF] Application is shutting down...
