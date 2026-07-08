@@ -71,6 +71,12 @@ builder.Logging.AddSerilog(logger);
 
 var app = builder.Build();
 
+using (var scope = app.Services.CreateScope())
+{
+    var db = scope.ServiceProvider.GetRequiredService<QulensDb>();
+    db.Database.Migrate();
+}
+
 
 if (app.Environment.IsDevelopment())
 {
