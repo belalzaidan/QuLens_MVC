@@ -1,4 +1,10 @@
 {
+  "name": "qulens-mvc",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "npm install && dotnet build && dotnet run --project Qulens.csproj",
+    "dev": "dotnet watch run --project Qulens.csproj"
+  },
   "dependencies": {
     "bootstrap": "^5.3.3",
     "jquery": "^3.7.1",
